@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Año Nuevo 2027 ❤️ Miriam</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Pantalla de carga / sorpresa inicial -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="heart">❤️</div>
+      <p>Abriendo un mensaje especial para ti...</p>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div id="main-content" class="hidden">
+
+    <!-- Portada -->
+    <header class="hero">
+      <div class="overlay"></div>
+      <div class="hero-text">
+        <h1 class="cursive">Happy New Year</h1>
+        <h2>2027</h2>
+        <p class="subtitle">Para la mujer de mi vida y la mamá de nuestro bebé</p>
+        <h3 class="name">Miriam ❤️</h3>
+        <button id="btn-scroll" class="btn">Descubrir nuestra gran noticia</button>
+      </div>
+      <div class="floating-hearts" id="hearts"></div>
+    </header>
+
+    <!-- Dedicatoria -->
+    <section class="dedication">
+      <div class="container">
+        <h2 class="section-title">Para Miriam, mi persona favorita</h2>
+        <p class="message">
+          Este 2027 no solo llega un nuevo año… llega la etapa más hermosa de nuestras vidas.
+        </p>
+        <p class="message">
+          Gracias por ser mi compañera, mi amor y ahora también la mamá de nuestro bebé.
+          Estoy más que emocionado de vivir este camino juntos, de la mano, los tres.
+        </p>
+        <p class="signature">— Con todo mi amor, para ti y para nuestro pequeño</p>
+      </div>
+    </section>
+
+    <!-- Anuncio del bebé -->
+    <section class="baby-announcement">
+      <div class="container">
+        <div class="baby-card">
+          <div class="baby-icon">👶</div>
+          <h2>Estamos esperando un bebé</h2>
+          <p class="baby-text">
+            2027 será el año en que conozcamos a la personita que ya está llenando nuestros corazones de ilusión.
+          </p>
+          <p class="baby-subtext">
+            Nuestro mayor regalo está en camino… y no podemos estar más felices.
+          </p>
+          <div class="hearts-row">💕 🍼 💕</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de recuerdos -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Nuestros recuerdos</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="assets/foto1.jpeg" alt="Nuestra aventura" />
+            <div class="caption">Nuestra aventura</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/foto2.jpeg" alt="Un día para celebrar" />
+            <div class="caption">Un día para celebrar</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/foto3.jpeg" alt="Una sonrisa contigo" />
+            <div class="caption">Una sonrisa contigo</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/foto4.jpeg" alt="A tu lado en cada camino" />
+            <div class="caption">A tu lado en cada camino</div>
+          </div>
+          <div class="gallery-item wide">
+            <img src="assets/foto5.jpeg" alt="Mi lugar favorito" />
+            <div class="caption">Mi lugar favorito ❤️</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarjetas de mensajes -->
+    <section class="cards">
+      <div class="container">
+        <h2 class="section-title">Mis deseos para ustedes</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon">🌸</div>
+            <h3>Para ti, Miriam</h3>
+            <p>Que este año te sientas más amada, cuidada y apoyada que nunca. Eres y serás una mamá increíble.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">👶</div>
+            <h3>Para nuestro bebé</h3>
+            <p>Ya te esperamos con tanta ilusión. Que crezcas sano, fuerte y rodeado del amor más grande del mundo.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🥰</div>
+            <h3>Para nosotros</h3>
+            <p>Que este 2027 sea el comienzo de la familia que siempre soñamos. Los tres, juntos, para siempre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mensaje final -->
+    <section class="final">
+      <div class="container">
+        <h2 class="cursive">Feliz Año Nuevo, Miriam</h2>
+        <p class="big-message">Mi amor, mi compañera y la mamá de nuestro bebé.</p>
+        <p>2027 será inolvidable… porque lo viviremos los tres.</p>
+        <div class="heart-final">❤️👶❤️</div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Audio de fondo -->
+  <audio id="bg-music" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <!-- Botón de control de música -->
+  <button id="music-btn" class="music-btn" title="Activar / Silenciar música">
+    🔇
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
